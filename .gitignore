@@ -1,0 +1,11 @@
+# OS / Editor junk
+desktop.ini
+Thumbs.db
+.DS_Store
+*.bak
+*.tmp
+*.old_backup
+
+# Local secrets or personal notes
+.env
+local-*.md
